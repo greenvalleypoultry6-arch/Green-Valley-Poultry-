@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Valley Poultry | Quality Livestock & Farm Products</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Arial, sans-serif;}
+    body {background:#f8fff8; color:#333; line-height:1.6;}
+    
+    header {background: linear-gradient(135deg, #2e7d32, #43a047); color:white; padding:60px 20px; text-align:center;}
+    header h1 {font-size:2.5em; margin-bottom:10px;}
+    header p {font-size:1.2em; opacity:0.9;}
+    
+    nav {background:#1b5e20; padding:15px; text-align:center; position:sticky; top:0;}
+    nav a {color:white; text-decoration:none; margin:0 15px; font-weight:500;}
+    nav a:hover {text-decoration:underline;}
+    
+    .container {max-width:1100px; margin:auto; padding:40px 20px;}
+    h2 {text-align:center; color:#2e7d32; margin-bottom:30px; font-size:2em;}
+    
+    .grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:25px;}
+    .card {background:white; padding:25px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.08); border-top:4px solid #43a047; transition:0.3s;}
+    .card:hover {transform:translateY(-5px);}
+    .card h3 {color:#2e7d32; margin-bottom:15px;}
+    .price {font-size:22px; font-weight:bold; color:#e65100; margin:10px 0;}
+    
+    .btn {display:inline-block; padding:12px 25px; background:#2e7d32; color:white; text-decoration:none; border-radius:8px; margin-top:10px; font-weight:600; transition:0.3s;}
+    .btn:hover {background:#1b5e20;}
+    .btn-whatsapp {background:#25D366;}
+    .btn-whatsapp:hover {background:#128C7E;}
+    
+    .about, .services, .testimonials {margin:50px 0;}
+    .services .card {text-align:left;}
+    .testimonial {font-style:italic; background:#e8f5e9; padding:20px; border-left:4px solid #43a047; border-radius:8px;}
+    
+    form {background:white; padding:30px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.08);}
+    input, textarea {width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:8px;}
+    button {width:100%; padding:14px; background:#2e7d32; color:white; border:none; border-radius:8px; font-size:16px; cursor:pointer; font-weight:600;}
+    button:hover {background:#1b5e20;}
+    
+    footer {background:#1b5e20; color:white; text-align:center; padding:30px 20px; margin-top:50px;}
+    
+    .floating-whatsapp {position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px 20px; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 4px 10px rgba(0,0,0,0.2);}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Green Valley Poultry</h1>
+  <p>Your Trusted Source for Quality Livestock & Farm Products</p>
+  <a href="#contact" class="btn" style="margin-top:20px;">Get a Quote</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Green Valley Poultry has been providing healthy, farm-raised livestock to families and businesses since 2020. 
+      We specialize in ethical farming, quality feed, and excellent customer service. Our goal is to bring fresh, 
+      affordable farm products directly to you.
+    </p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products & Prices</h2>
+    <div class="grid">
+      
+      <div class="card">
+        <h3>🐔 Chickens</h3>
+        <p>Broiler Chicken</p><p class="price">$15.00</p>
+        <p>Layer Chicken</p><p class="price">$18.00</p>
+        <p>Day-Old Chicks</p><p class="price">$2.50</p>
+        <a href="mailto:greenvalleypoultry6@gmail.com?subject=Order%20Chickens" class="btn">Order via Email</a>
+      </div>
+
+      <div class="card">
+        <h3>🐄 Cows</h3>
+        <p>Dairy Cow</p><p class="price">$1000.00</p>
+        <p>Beef Cow</p><p class="price">$1500.00</p>
+        <p>Calf</p><p class="price">$500.00</p>
+        <a href="mailto:greenvalleypoultry6@gmail.com?subject=Order%20Cows" class="btn">Order via Email</a>
+      </div>
+
+      <div class="card">
+        <h3>🐐 Goats</h3>
+        <p>Young Goat</p><p class="price">$150.00</p>
+        <p>Breeding Goat</p><p class="price">$300.00</p>
+        <p>Buck</p><p class="price">$400.00</p>
+        <a href="mailto:greenvalleypoultry6@gmail.com?subject=Order%20Goats" class="btn">Order via Email</a>
+      </div>
+
+      <div class="card">
+        <h3>🐰 Rabbits</h3>
+        <p>Young Rabbit</p><p class="price">$25.00</p>
+        <p>Breeding Pair</p><p class="price">$60.00</p>
+        <p>Meat Rabbit</p><p class="price">$35.00</p>
+        <a href="mailto:greenvalleypoultry6@gmail.com?subject=Order%20Rabbits" class="btn">Order via Email</a>
+      </div>
+
+      <div class="card">
+        <h3>🐱 Cats</h3>
+        <p>Domestic Cat</p><p class="price">$50.00</p>
+        <p>Pedigree Cat</p><p class="price">$120.00</p>
+        <p>Kittens</p><p class="price">$80.00</p>
+        <a href="mailto:greenvalleypoultry6@gmail.com?subject=Order%20Cats" class="btn">Order via Email</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🚚 Farm Delivery</h3>
+        <p>We deliver livestock safely to your location within Camden and nearby states. Clean transport, healthy animals.</p>
+      </div>
+      <div class="card">
+        <h3>👨‍🌾 Farm Consultation</h3>
+        <p>Need help starting your own poultry or livestock farm? We offer expert advice and setup support.</p>
+      </div>
+      <div class="card">
+        <h3>📦 Bulk Orders</h3>
+        <p>Special discounts for restaurants, schools, and bulk buyers. Contact us for wholesale pricing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="grid">
+      <div class="testimonial">
+        "The chickens I got from Green Valley were so healthy. Delivery was fast and professional." - <b>Bianca, Soho</b>
+      </div>
+      <div class="testimonial">
+        "Best dairy cows in the market. The team guided me on feeding too. Highly recommend!" - <b>Mr. Johnson, Camden</b>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="mailto:greenvalleypoultry6@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your Name" required>
+      <input type="email" name="Email" placeholder="Your Email" required>
+      <input type="text" name="Phone" placeholder="Your Phone Number">
+      <textarea name="Message" rows="5" placeholder="What would you like to order?" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p style="text-align:center; margin-top:15px;">
+      Or Email us directly: <a href="mailto:greenvalleypoultry6@gmail.com">greenvalleypoultry6@gmail.com</a>
+    </p>
+  </section>
+
+</div>
+
+
+
+<footer>
+  <p>© 2026 Green Valley Poultry. All Rights Reserved.</p>
+  <p> | greenvalleypoultry6@gmail.com</p>
+</footer>
+
+</body>
+</html>
